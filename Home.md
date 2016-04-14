@@ -1,9 +1,12 @@
-# Location Tab 
+## Presentation
+Little big mouse is a tool to allow correct mouse crossing from screen to screen when using multiple monitors whith various Dpi scaling.
+
+## Location Tab 
 to place screens
-# Size tab 
+## Size tab 
 to control Monitor physical size when not accurately found, border size may be control here too.
 
-# Options
+## Options
 **Allow overlaps** : Screens might overlap (essentialy to allow border overlap)
 **Allow discontinuity** : Allows gaps between screens
 **Show Rulers** : Display rulers on screen to allow fine adjustments
