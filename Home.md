@@ -7,13 +7,19 @@ to place screens
 to control Monitor physical size when not accurately found, border size may be control here too.
 
 ## Options
-**Allow overlaps** : Screens might overlap (essentialy to allow border overlap)
+**Allow overlaps** : Screens might overlap (essentially to allow border overlap)
+
 **Allow discontinuity** : Allows gaps between screens
+
 **Show Rulers** : Display rulers on screen to allow fine adjustments
 
+
 **Adjust Speed** : Change mouse speed to get a consistent actual mouse speed with different dpi.
+
 **Adjust Pointer** : Adjust pointer size when monitor changes
+
 _those two might be used only if Windows Dpi scaling turned off : every screen is 100%_
+
 _Please note that for now those options will setback pointer ans speed to default system one._
 
 **Allow Corner crossing** : When corners does not exactly match you can cross anyway.
