@@ -1,6 +1,9 @@
 ## Presentation
 Little big mouse is a tool to allow correct mouse crossing from screen to screen when using multiple monitors whith various Dpi scaling.
 
+## Download
+https://github.com/mgth/LittleBigMouse/releases
+
 ## Location Tab 
 to place screens
 ## Size tab 
