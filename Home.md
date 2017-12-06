@@ -5,7 +5,12 @@ Little big mouse is a tool to allow correct mouse crossing from screen to screen
 https://github.com/mgth/LittleBigMouse/releases
 
 ## Location Tab 
-to place screens
+to place screens.
+
+Here, you might want to click on the ruler icon to show rulers for fine adjustment.
+Select a screen for reference and drag blue rulers accuratly. 
+You may use mouse wheel to zoom screens in order to compensate distance.
+
 ## Size tab 
 to control Monitor physical size when not accurately found, border size may be control here too.
 
@@ -13,9 +18,6 @@ to control Monitor physical size when not accurately found, border size may be c
 **Allow overlaps** : Screens might overlap (essentially to allow border overlap)
 
 **Allow discontinuity** : Allows gaps between screens
-
-**Show Rulers** : Display rulers on screen to allow fine adjustments
-
 
 **Adjust Speed** : Change mouse speed to get a consistent actual mouse speed with different dpi.
 
