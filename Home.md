@@ -8,7 +8,7 @@ https://github.com/mgth/LittleBigMouse/releases
 to place screens.
 
 Here, you might want to click on the ruler icon to show rulers for fine adjustment.
-Select a screen for reference and drag blue rulers accuratly. 
+Select a screen for reference and drag blue rulers accurately. 
 You may use mouse wheel to zoom screens in order to compensate distance.
 
 ## Size tab 
