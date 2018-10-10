@@ -20,7 +20,7 @@ Little Big Mouse is available from the GitHub repository. Use this procedure to 
 
 Follow these steps:
 1. Download the latest release from the Little Big Mouse GitHub repository.
-    **Note: **Ensure that you download the .exe file. You can also download the source code.
+    **Note:** Ensure that you download the .exe file. You can also download the source code.
 2. Run the Little Big Mouse installer from your computer.
     The Setup dialog appears.
 3. (Optional) Type a new path into the text box or select a folder via the Browse button to change the default 
