@@ -53,7 +53,7 @@ LBM divides the interface into three sections. The sections and functions of the
     * Display capabilities such as size and resolution.
     * Display adapters
     * Relative display positions
-*** Bottom Panel**:
+* **Bottom Panel:**
   Access options and operations in this panel.
     * The four buttons operate as follows:
         * **Copy config to clipboard**:
@@ -81,7 +81,7 @@ LBM divides the interface into three sections. The sections and functions of the
           Changes mouse speed to be consistent when moving between displays with different DPI (Dots Per Inch) values.
         * **Adjust Pointer**:
           Change mouse pointer size to be consistent when moving between displays with different DPI values.
-          **Note: **If Windows display zoom is active, Adjust Speed and Adjust Pointer are disabled in Little Big Mouse. 
+          **Note:** If Windows display zoom is active, **Adjust Speed and Adjust Pointer** are disabled in Little Big Mouse. 
           These options are set by Windows when display zoom is active.
         * **Allow Corner Crossing**:
           Enables virtual corner crossing. If your displays are not at equal heights, LBM can smooth corner mouse 
