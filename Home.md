@@ -1,4 +1,4 @@
-## Little Big Mouse
+# Little Big Mouse
 As a user of two or more displays of different types, mouse transitions between displays are sometimes unpredictable. The mouse pointer can appear to jump between displays. Use Little Big Mouse (LBM) to solve mouse transition problems. Little Big Mouse ensures smooth mouse movement between displays to avoid missed clicks and frustrating searches for a mouse pointer.
 
 Little Big Mouse enables:
