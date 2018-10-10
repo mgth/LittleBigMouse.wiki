@@ -1,5 +1,7 @@
 # Little Big Mouse
-As a user of two or more displays of different types, mouse transitions between displays are sometimes unpredictable. The mouse pointer can appear to jump between displays. Use Little Big Mouse (LBM) to solve mouse transition problems. Little Big Mouse ensures smooth mouse movement between displays to avoid missed clicks and frustrating searches for a mouse pointer.
+As a user of two or more displays of different types, the mouse pointer can appear to jump between displays. Use Little Big Mouse (LBM) to solve mouse transition problems. 
+
+LBM ensures smooth mouse movement between displays to avoid missed clicks and frustrating searches for a mouse pointer.
 
 Little Big Mouse enables:
 
@@ -10,7 +12,7 @@ Little Big Mouse enables:
 * Display color and brightness balancing
 * Access to display debugging information
 
-Little Big Mouse is an open source project. Little Big Mouse is protected by the GNU General Public License as published by the Free Software Foundation.
+Little Big Mouse is an open source project and is protected by the GNU General Public License as published by the Free Software Foundation.
 
 ## Download Link
 https://github.com/mgth/LittleBigMouse/releases
@@ -23,12 +25,13 @@ Follow these steps:
     **Note:** Ensure that you download the .exe file. You can also download the source code.
 2. Run the Little Big Mouse installer from your computer.
     The Setup dialog appears.
-3. (Optional) Type a new path into the text box or select a folder via the Browse button to change the default 
+3. (Optional) Type a new path into the text box or select a folder via the **Browse** button to change the default 
    installation path.
-4. Select Next to install LBM.
+4. Select **Next** to install LBM.
     The dialog shows the installation progress and indicates when the process is complete.
-5. Select Finish. 
+5. Select **Finish**. 
     The dialog closes. LBM runs if you select the checkbox.
+
 You installed Little Big Mouse. Access the program from the Start Menu.
 
 # Interface
@@ -101,6 +104,7 @@ Access the following Little Big Mouse functionality through the main window:
 * Change display size
 * Change display position
 * Change display color
+
 You can also access options and undo any changes.
 
 ## View Display info
@@ -163,7 +167,7 @@ The images of your displays now have a blue background.
 3. (Optional) Select any of the options from the options bar.
 4. Select Play to apply your changes. 
 5. Close Little Big Mouse. 
-The task continues to run in the background. Reopen the program by selecting the icon in the task tray.
+The task continues to run in the background. Select the LBM icon in the task tray to reopen the program.
 
 You adjusted the relative positions of your displays and smoothed mouse transitions between displays. 
 
@@ -180,6 +184,7 @@ The image of your displays changes to show five color bars.
 * Red
 * Green
 * Blue
+
 The number under each slider indicates the current value of that component in a range from 0 to 100.
 
 **Important!** Only drag a slider if there is a number under the slider. If the number is not under the slider, LBM failed to read the value from your display and behavior may be erratic.
