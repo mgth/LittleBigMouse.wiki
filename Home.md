@@ -18,7 +18,9 @@ Little Big Mouse is an open source project and is protected by the GNU General P
 https://github.com/mgth/LittleBigMouse/releases
 
 #  Install
-Little Big Mouse is available from the GitHub repository. Use this procedure to install Little Big Mouse. 
+Little Big Mouse is available from the GitHub repository. Use this procedure to install Little Big Mouse.
+
+**IMPORTANT: LBM supported only on Windows 10.** 
 
 Follow these steps:
 1. Download the latest release from the Little Big Mouse GitHub repository.
