@@ -195,3 +195,17 @@ The number under each slider indicates the current value of that component in a 
 Your changes are saved automatically.
 
 You used LBM to correct the color balance of your displays.
+
+#  Command Line
+You can use the command line to start/stop Little Big Mouse (eg in batch scripts)
+
+1. To start Little Big Mouse  
+This is the equivalent of right click on the LBM system tray icon -> Start  
+<install_directory>\LittleBigMouse_Daemon.exe --start  
+  
+2. To stop Little Big Mouse  
+This is the equivalent of right click on the LBM system tray icon -> Stop  
+<install_directory>\LittleBigMouse_Daemon.exe --stop  
+  
+For example:  
+C:\>C:\Program Files\LittleBigMouse\LittleBigMouse_Daemon.exe --start
