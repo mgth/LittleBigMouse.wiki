@@ -201,11 +201,11 @@ You can use the command line to start/stop Little Big Mouse (eg in batch scripts
 
 1. To start Little Big Mouse  
 This is the equivalent of right click on the LBM system tray icon -> Start  
-<install_directory>\LittleBigMouse_Daemon.exe --start  
+`<install_directory>\LittleBigMouse_Daemon.exe --start`
   
 2. To stop Little Big Mouse  
 This is the equivalent of right click on the LBM system tray icon -> Stop  
-<install_directory>\LittleBigMouse_Daemon.exe --stop  
+`<install_directory>\LittleBigMouse_Daemon.exe --stop`
   
 For example:  
-C:\>C:\Program Files\LittleBigMouse\LittleBigMouse_Daemon.exe --start
+`C:\>"C:\Program Files\LittleBigMouse\LittleBigMouse_Daemon.exe" --start`
