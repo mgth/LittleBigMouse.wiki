@@ -1,7 +1,9 @@
 # Pre-request
 You need visual studio 2022 preview (may work in 2022, please tell)
 In visual studio installer check :
+
 [x] .Net Desktop development
+
 [x] C++ Desktop development
 
 # Cloning
