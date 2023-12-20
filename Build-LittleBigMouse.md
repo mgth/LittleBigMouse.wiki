@@ -1,5 +1,5 @@
 # Pre-request
-You need visual studio 2022 preview (it will also work in 2022)
+You need visual studio 2022 (preview or released)
 
 In visual studio installer check :
 
