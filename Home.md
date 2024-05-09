@@ -44,32 +44,7 @@ LBM divides the interface into three sections. The sections and functions of the
 
 * **Top Panel**:
     Access the view tabs in this panel. From left to right the view tabs enable access to the following functions:
-    * **Info**:
-      Access display and display adapter information
-    * **Size**:
-      Change the relative sizes of displays
-    * **Position**:
-      Change the relative positions of displays
-    * **Vcp Control**:
-      Change color and brightness profiles of displays
-* **Center Panel**:
- Shows the representation of your display devices. When you select tabs, the information in this panel changes. The 
- default view shows the following information:
-    * Display makes and models.
-    * Display capabilities such as size and resolution.
-    * Display adapters
-    * Relative display positions
-* **Bottom Panel:**
-  Access options and operations in this panel.
-    * The four buttons operate as follows:
-        * **Copy config to clipboard**:
-          Copies all display adapter and display information to the Clipboard for use outside of Little Big Mouse
-        * **Play**:
-          Enables Little Big Mouse functionality
-        * **Stop**:
-          Disables Little Big Mouse functionality
-        * **Undo**:
-          Undo your last action
+    * **Configuration**
     * The checkboxes set program options as follows:
         * **Horizontal Loop**:
           Enables the horizontal looping feature. When your mouse pointer exits the right border of your displays, it                 
@@ -99,6 +74,33 @@ LBM divides the interface into three sections. The sections and functions of the
           Starts LBM when you log in to Windows.
         * **Enabled**:
           Indicates that LBM is enabled.
+    * **Info**:
+      Access display and display adapter information
+    * **Size**:
+      Change the relative sizes of displays
+    * **Position**:
+      Change the relative positions of displays
+    * **Vcp Control**:
+      Change color and brightness profiles of displays
+* **Center Panel**:
+ Shows the representation of your display devices. When you select tabs, the information in this panel changes. The 
+ default view shows the following information:
+    * Display makes and models.
+    * Display capabilities such as size and resolution.
+    * Display adapters
+    * Relative display positions
+* **Bottom Panel:**
+  Access operations in this panel.
+    * The four buttons operate as follows:
+        * **Copy config to clipboard**:
+          Copies all display adapter and display information to the Clipboard for use outside of Little Big Mouse
+        * **Play**:
+          Enables Little Big Mouse functionality
+        * **Stop**:
+          Disables Little Big Mouse functionality
+        * **Undo**:
+          Undo your last action
+
 
 # Use
 Access the following Little Big Mouse functionality through the main window:
