@@ -45,7 +45,7 @@ LBM divides the interface into three sections. The sections and functions of the
 * **Top Panel**:
     Access the view tabs in this panel. From left to right the view tabs enable access to the following functions:
     * **Configuration**
-    * The checkboxes set program options as follows:
+    The checkboxes set program options as follows:
         * **Horizontal Loop**:
           Enables the horizontal looping feature. When your mouse pointer exits the right border of your displays, it                 
           reappears on the left border of your displays. The loop also works in reverse.
@@ -82,6 +82,7 @@ LBM divides the interface into three sections. The sections and functions of the
       Change the relative positions of displays
     * **Vcp Control**:
       Change color and brightness profiles of displays
+      (this function is disabled in current version)
 * **Center Panel**:
  Shows the representation of your display devices. When you select tabs, the information in this panel changes. The 
  default view shows the following information:
@@ -92,6 +93,8 @@ LBM divides the interface into three sections. The sections and functions of the
 * **Bottom Panel:**
   Access operations in this panel.
     * The four buttons operate as follows:
+        * **Save configuration**
+          Save current configuration
         * **Copy config to clipboard**:
           Copies all display adapter and display information to the Clipboard for use outside of Little Big Mouse
         * **Play**:
@@ -99,7 +102,7 @@ LBM divides the interface into three sections. The sections and functions of the
         * **Stop**:
           Disables Little Big Mouse functionality
         * **Undo**:
-          Undo your last action
+          Reload last saved configuration
 
 
 # Use
@@ -108,6 +111,7 @@ Access the following Little Big Mouse functionality through the main window:
 * View display info
 * Change display size
 * Change display position
+* Change borders resistance
 * Change display color
 
 You can also access options and undo any changes.
@@ -120,7 +124,6 @@ Follow these steps:
 2. Use your mouse wheel or the scroll bar in each display image to scroll through the text information.
 3. (Optional) To copy the display text information:
  * To copy individual values, select the information in the display image.
-**Note:** Little Big Mouse allows you to edit the values in the info tab but the program does not store these changes.
  * To take a copy of all current display hardware and display driver information, select **Copy config to clipboard**.
 
 You accessed display hardware and display driver information for your system. 
@@ -175,6 +178,12 @@ The images of your displays now have a blue background.
 The task continues to run in the background. Select the LBM icon in the task tray to reopen the program.
 
 You adjusted the relative positions of your displays and smoothed mouse transitions between displays. 
+
+## Change borders resistance
+Objects near borders can be hard to clic without having the cursor to cross the border
+With border resistance you can add a virtual distance in mm before moving to next monitor.
+1. Select the **Borders resistance** button to open the tab.
+2. Change value for each border
 
 ## Change the Color Balance of Your Displays
 Mismatched color profiles result in difficulties such as comparing images on separate displays. Little Big Mouse gives the ability to change the color profiles for better color matching between displays.
