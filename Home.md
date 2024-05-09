@@ -7,6 +7,7 @@ Little Big Mouse enables:
 
 * Smooth mouse transitions between multiple displays
 * DPI aware mouse transitions
+* Border resistance
 * Infinite mouse scrolling
 * Display size adjustments
 * Display color and brightness balancing
