@@ -18,6 +18,12 @@ I cannot see any difference but might be helpful if you notice mouse lag on heav
 # Mouse
 
 ## Algorithm
+Chose the algorithm used to compute next mouse location.
+
+- strait : the cursor will enter the monitor at the same position it leaved the previous one. Movement are constrained horizontal or vertical.
+
+- Corner crossing : Mouse enter 
+
 
 ## Max travel distance
 
